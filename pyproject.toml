@@ -1,0 +1,4 @@
+[project]
+name = "aciq-ferma"
+version = "1.0.0"
+dependencies = ["flet", "requests"]
